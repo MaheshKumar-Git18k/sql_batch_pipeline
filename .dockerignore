@@ -1,0 +1,17 @@
+#environment varibales
+.env
+*.env
+
+#virtual environment
+project-env/
+.venv/
+venv/
+
+#Git
+.Git
+.gitignore
+
+#system files and logs
+.DS_STore
+Thumbs.db
+*.log
