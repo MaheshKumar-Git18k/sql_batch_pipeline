@@ -1,7 +1,7 @@
 A lightweight, containerized database execution engine built on Docker and MySQL 8.0. This 
-project establishes an automated, reproducible container environment to execute a 35-query 
+project establishes an automated, reproducible container environment to execute a query 
 SQL batch against a remote MySQL instance. By decoupling environment configura on from 
-source code, the pipeline guarantees cross-pla orm execu on consistency while strictly 
+source code, the pipeline guarantees cross-platform execu on consistency while strictly 
 adhering to security and secret-management best practices.
 
 docker run --rm --env-file .env maheshkumar18k/prce-001 
